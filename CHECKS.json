@@ -1,0 +1,116 @@
+[
+  {
+    "package": "Green12-cosets",
+    "status": "passed",
+    "stdout_sha256": "31e3de815f331f578d7155c85d27861fb09b53d09fa990e419c2bff4f5c3badd",
+    "source_sha256": "cf7db4d8ebb99093c3581459a24f7043fc64e61b86b36a1f71b055446b63b813"
+  },
+  {
+    "package": "Green12-energy",
+    "status": "passed",
+    "stdout_sha256": "d5a7b356f779f1320f36a9f6736f03f364a23bc50ffe82c743b58d7f83dd71b1",
+    "source_sha256": "e54755d6cc793158dfd8bebdb4ff5212d8d2f4542c52afe735a73efb9dd7027f"
+  },
+  {
+    "package": "Green12-entropy",
+    "status": "passed",
+    "stdout_sha256": "aff3c540a98023662127476ba8f65a2b70b2fbe3b05a6cc856601f6e4fbd3db6",
+    "source_sha256": "1404554ca76bca62173a3eedc137c10edd8330deaa27a2881598e160d181d708"
+  },
+  {
+    "package": "Green12-erasure",
+    "status": "passed",
+    "stdout_sha256": "eb1be9251ced97dd9fa164b2a0f5f2dbd128dd1a76cd69cfec22a96e83d41a99",
+    "source_sha256": "ff6cd0718334bcb1303d825c7017064e182b34470ef19ead868912d1c36151a5"
+  },
+  {
+    "package": "Green12-exchange",
+    "status": "passed",
+    "stdout_sha256": "81f9a60a0ac0f582abbcc88150dcb9307299ce0536b31e378943694d2a132e85",
+    "source_sha256": "9a3265b870c02145398aeb398992b7c316ba93db6f09b1f7c6d9131abdcd5866"
+  },
+  {
+    "package": "Green12-latin",
+    "status": "passed",
+    "stdout_sha256": "0673d0a33da9048491fd241a88c796b14b5a470bac9e495a8d5a7064e7baf83a",
+    "source_sha256": "f268492c49eeda23f5fe4254a248957e27d436ec8ba3339531a8ed694907100f"
+  },
+  {
+    "package": "Green12-local",
+    "status": "passed",
+    "stdout_sha256": "92408aa00368956cde66e72b1ab893031d23ad988418f960c7e4d8fdbe73884c",
+    "source_sha256": "cde08a382e03159ef9af7c3bb1708b005d36055d945fac6c87b17169891d78a8"
+  },
+  {
+    "package": "Green12-moments",
+    "status": "passed",
+    "stdout_sha256": "88dd5ed1c49cc8ba0151167f3da2fb60a6a232aa35fde7bbd812cb4cf7a89b5c",
+    "source_sha256": "8a431a36cca0b5afb6d06f809a9a0a0e92abf1f1b1bf0e20da805676a5161faf"
+  },
+  {
+    "package": "Green12-order",
+    "status": "passed",
+    "stdout_sha256": "df324b085fbeb55b6660f7b8d2144fc2c7b3546e51bbc315e7125191acf0b953",
+    "source_sha256": "31729dd9891fc9882c943b98b128834e58b55229e6a6cd7350f3d5517cc90ac9"
+  },
+  {
+    "package": "Green12-origin",
+    "status": "passed",
+    "stdout_sha256": "30f259e3e38633144d6f72590a8eb462c597b3d8555a6cf569f5c5185dbeff4b",
+    "source_sha256": "fc430e6cffd7b2cf0bc3651807463efe894cdb2ac986385578295ae02dc5acd7"
+  },
+  {
+    "package": "Green12-pair",
+    "status": "passed",
+    "stdout_sha256": "7b34f88a43409e4ca8a4cd38df3b27d3f0197180c30a314be5f1eb269f0fe148",
+    "source_sha256": "d08f8c1f3b93a3ad759d27521806f95b9e990fc68c41520b0f3ea82088136ef1"
+  },
+  {
+    "package": "Green12-profile",
+    "status": "passed",
+    "stdout_sha256": "06f464c78ab147fb4a1020b96ef4a0ac08418b64d5c63a545dc332962fd74988",
+    "source_sha256": "43e1b9d84ab486ef73f9b4fb053fabb286c95ed00a88ed7dec67c039ddca610f"
+  },
+  {
+    "package": "Green12-relabel",
+    "status": "passed",
+    "stdout_sha256": "a382bb00c43e8b9789eb40d5bc6c140028b81a8a7a2284d6e02ff3ff55319942",
+    "source_sha256": "9455d34df570878f0200ef7ef50a905398e4374fd4f76af7d0597652ed968369"
+  },
+  {
+    "package": "Green12-selection",
+    "status": "passed",
+    "stdout_sha256": "746cbe719bc15c6e2f1a805eb1cc20d940a1ec1428029880f3c2687ef25aefca",
+    "source_sha256": "0b128ea2d694580bcdbdddf44e2e9ef967b48fbac27e28b55fe3c8458b1da34c"
+  },
+  {
+    "package": "Green12-shifts",
+    "status": "passed",
+    "stdout_sha256": "d71e1ee8a6868960ad7e71e3ecbee7adc7e520ef77292976887c96a8eccdd709",
+    "source_sha256": "09a5c818d9d306a7b3ce9bbdf93d45339562635fecc3c4ce4419a8461d9fb1a8"
+  },
+  {
+    "package": "Green12",
+    "status": "passed",
+    "stdout_sha256": "a1d16a8fdcd3a5976d83da932abe9489baeaa3563c23ef19e3768c0d7fbb6123",
+    "source_sha256": "521018dd097747a5b5b67ed440053b79ec5091d6fae9c22c0218ea2679f30442"
+  },
+  {
+    "package": "Green12-sphere",
+    "status": "passed",
+    "stdout_sha256": "52ff340f08bf99c3fce0bfe7aae2ba44e792f4b9dbad17283be0c7a05b47485a",
+    "source_sha256": "b3f72a3acc5fceb57c115b4bb979c7a6a12cc921ab7a599d7065a8b3b79bb183"
+  },
+  {
+    "package": "Green12-threshold",
+    "status": "passed",
+    "stdout_sha256": "0f256012bf57552372eb139f793ce01cf90663d14d27682e2c491549603d03ba",
+    "source_sha256": "d5539c818d26f14257fbec0cab971afc35cd16705a773d68af092eb8190b2119"
+  },
+  {
+    "package": "Green12-trace",
+    "status": "passed",
+    "stdout_sha256": "a20abfeb768da8753b981b2ecb55cd6960a0afa13f700c593903e16d8821f842",
+    "source_sha256": "dd0a09086c62bfc185d6fc3f57d6e9d3b6cfd5f22cc36f97bde5cf2cb0b8f69f"
+  }
+]
